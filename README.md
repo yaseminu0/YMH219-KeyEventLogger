@@ -18,12 +18,6 @@ Uygulama, kullanıcı kayıt işlemini başlattığında yalnızca kendi pencere
 
 Projenin amacı; C# ile olay yönetimi, sınıf ve nesne kullanımı, servis-model ayrımı ve dosya işlemleri konularını uygulamalı olarak geliştirmektir.
 
-## 🖼️ Uygulama Görseli
-
-<p align="center">
-  <img src="Screenshots/key-event-log.png" alt="Key Event Logger uygulamasında kaydedilen klavye olayları" width="800">
-</p>
-
 ## ✨ Özellikler
 
 | Özellik | Açıklama |
