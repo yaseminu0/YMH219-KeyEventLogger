@@ -1,59 +1,59 @@
 # Key Event Logger
 
-A simple Windows Forms application developed in **C#** for the **YMH 219 – Object-Oriented Programming (Nesne Tabanlı Programlama)** course at Fırat University.
+Fırat Üniversitesi **YMH 219 – Nesne Tabanlı Programlama** dersi kapsamında C# kullanılarak geliştirilmiş basit bir Windows Forms uygulamasıdır.
 
-The application demonstrates how keyboard events can be handled inside a Windows Forms application, displayed with timestamps, and exported to a text file.
+Uygulama, Windows Forms içerisinde klavye olaylarının nasıl yakalanabileceğini, zaman bilgisiyle birlikte listelenebileceğini ve bir metin dosyasına kaydedilebileceğini göstermektedir.
 
-## Features
+## Özellikler
 
-- **Start** – starts recording keyboard events.
-- **Stop** – stops recording keyboard events.
-- **Clear** – clears the displayed events and the current in-memory log.
-- **Save** – exports recorded events to a `.txt` file.
-- **Timestamped entries** – each recorded key is stored with the time it was pressed.
-- **Status display** – shows whether recording is active or stopped.
+- **Start:** Klavye tuşlarını kaydetmeye başlar.
+- **Stop:** Klavye kaydını durdurur.
+- **Clear:** Ekrandaki kayıtları ve bellekte tutulan mevcut kayıt listesini temizler.
+- **Save:** Kaydedilen tuş bilgilerini bir `.txt` dosyasına aktarır.
+- **Zaman bilgisi:** Her tuş kaydı, basıldığı saat bilgisiyle birlikte saklanır.
+- **Durum göstergesi:** Kaydın aktif veya durmuş olduğunu gösterir.
 
-## Important scope and privacy note
+## Kapsam ve Gizlilik
 
-This project records keyboard events **only while its own application window is active**. It does not run as a system-wide keyboard monitor and does not capture input from other applications. Use the application only for your own testing and learning.
+Bu proje, klavye olaylarını **yalnızca uygulamanın kendi penceresi aktifken** kaydeder. Sistem genelinde çalışan bir klavye izleme aracı değildir ve diğer uygulamalara girilen bilgileri kaydetmez. Uygulama yalnızca kişisel test ve öğrenme amacıyla kullanılmalıdır.
 
-## Technologies
+## Kullanılan Teknolojiler
 
 - C#
 - .NET 10 (Windows)
 - Windows Forms
 - Visual Studio 2026
 
-## Requirements
+## Gereksinimler
 
-- Windows
-- Visual Studio 2026 (or a compatible Visual Studio version)
-- .NET 10 SDK with Windows Forms support
+- Windows işletim sistemi
+- Visual Studio 2026 veya uyumlu bir Visual Studio sürümü
+- Windows Forms desteğine sahip .NET 10 SDK
 
-## How to run
+## Kurulum ve Çalıştırma
 
-1. Clone the repository:
+1. Depoyu bilgisayarınıza klonlayın:
 
    ```bash
    git clone https://github.com/yaseminu0/YMH219-KeyEventLogger.git
    ```
 
-2. Open the project folder.
-3. Open **YMH219_KeyEventLogger.slnx** in Visual Studio.
-4. Wait for the project to load and restore its dependencies.
-5. Run the application using **F5** or **Start** in Visual Studio.
+2. Proje klasörünü açın.
+3. **YMH219_KeyEventLogger.slnx** çözüm dosyasını Visual Studio ile açın.
+4. Projenin yüklenmesini ve gerekli bağımlılıkların geri yüklenmesini bekleyin.
+5. Uygulamayı **F5** tuşuyla veya Visual Studio'daki **Start** seçeneğiyle çalıştırın.
 
-## How to use
+## Kullanım
 
-1. Run the application.
-2. Click **Start** to begin recording key presses while the application window is active.
-3. Type in the application's practice area.
-4. View the recorded key names and timestamps in the log list.
-5. Click **Stop** to stop recording.
-6. Click **Save** to choose a location and export the log as a text file.
-7. Click **Clear** to remove the current log entries.
+1. Uygulamayı çalıştırın.
+2. Tuş kaydını başlatmak için **Start** butonuna tıklayın.
+3. Uygulamanın pratik alanına yazı yazın.
+4. Basılan tuşları ve zaman bilgilerini kayıt listesinde görüntüleyin.
+5. Kaydı durdurmak için **Stop** butonuna tıklayın.
+6. Kayıtları bir metin dosyasına aktarmak için **Save** butonuna tıklayın ve dosyanın kaydedileceği konumu seçin.
+7. Mevcut kayıtları temizlemek için **Clear** butonunu kullanın.
 
-## Project structure
+## Proje Yapısı
 
 ```text
 YMH219-KeyEventLogger/
@@ -71,23 +71,24 @@ YMH219-KeyEventLogger/
     └── Properties/
 ```
 
-### Main components
+### Temel Bileşenler
 
-- **Form1.cs** – handles the user interface and keyboard events.
-- **Models/KeyLog.cs** – represents a recorded key and its timestamp.
-- **Services/KeyLoggerService.cs** – manages the recording state, stores entries, clears logs, and saves them to a text file.
+- **Form1.cs:** Kullanıcı arayüzünü ve klavye olaylarını yönetir.
+- **Models/KeyLog.cs:** Kaydedilen tuş bilgisini ve basılma zamanını temsil eder.
+- **Services/KeyLoggerService.cs:** Kayıt durumunu yönetir; kayıtları ekler, temizler ve metin dosyasına kaydeder.
 
-## Learning objectives
+## Öğrenme Hedefleri
 
-This project practices fundamental object-oriented programming and Windows Forms concepts, including:
+Bu proje kapsamında aşağıdaki C# ve Windows Forms konuları uygulanmıştır:
 
-- Event handling
-- Classes and objects
-- Separation of responsibilities
-- Working with collections
-- File input/output
-- Windows Forms controls and dialogs
+- Olay yönetimi (Event Handling)
+- Sınıflar ve nesneler (Classes and Objects)
+- Sorumlulukların ayrılması (Separation of Responsibilities)
+- Koleksiyonlarla çalışma (Collections)
+- Dosya işlemleri (File I/O)
+- Windows Forms kontrolleri ve iletişim kutuları (Dialogs)
 
-## Author
+## Ders Bilgisi
 
-Developed as a university course assignment for **YMH 219 – Nesne Tabanlı Programlama**.
+**Ders:** YMH 219 – Nesne Tabanlı Programlama  
+**Üniversite:** Fırat Üniversitesi
