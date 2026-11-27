@@ -1,46 +1,45 @@
-# Key Event Logger
+# KEY EVENT LOGGER
 
-**C# · .NET 10 · Windows Forms · Fırat Üniversitesi – YMH 219**
+**Windows Forms tabanlı klavye olaylarını kaydetme ve inceleme uygulaması**  
+C# • .NET 10 • Windows Forms • Event Handling
 
-Key Event Logger, Fırat Üniversitesi **YMH 219 – Nesne Tabanlı Programlama** dersi kapsamında geliştirilen bir Windows Forms uygulamasıdır. Uygulama, klavye olaylarının bir masaüstü uygulaması içerisinde yakalanmasını, zaman bilgisiyle kaydedilmesini, listelenmesini ve metin dosyasına aktarılmasını sağlar.
+![C Sharp](https://img.shields.io/badge/Language-C%23-68217A?logo=csharp&logoColor=white)
+![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
+![Windows Forms](https://img.shields.io/badge/Framework-Windows%20Forms-0078D7)
+![Student Project](https://img.shields.io/badge/Status-Student%20Project-6C63FF)
 
-## İçindekiler
+---
 
-- [Proje Hakkında](#proje-hakkında)
-- [Özellikler](#özellikler)
-- [Kapsam ve Gizlilik](#kapsam-ve-gizlilik)
-- [Kullanılan Teknolojiler](#kullanılan-teknolojiler)
-- [Kurulum ve Çalıştırma](#kurulum-ve-çalıştırma)
-- [Kullanım](#kullanım)
-- [Proje Yapısı](#proje-yapısı)
-- [Temel Bileşenler](#temel-bileşenler)
-- [Uygulanan OOP Konuları](#uygulanan-oop-konuları)
-- [Ders Bilgisi](#ders-bilgisi)
+## 📌 Proje Hakkında
 
-## Proje Hakkında
+**Key Event Logger**, Fırat Üniversitesi Yazılım Mühendisliği bölümü **YMH219 – Nesne Tabanlı Programlama** dersi kapsamında C# ve Windows Forms kullanılarak geliştirilen bir masaüstü uygulamasıdır.
 
-Uygulama, kullanıcı tarafından etkinleştirilen kayıt işlemi sırasında uygulama penceresine gelen klavye olaylarını takip eder. Kaydedilen olaylar arayüzde listelenir ve istenildiğinde `.txt` biçiminde dışa aktarılır.
+Uygulama, kullanıcı kayıt işlemini başlattığında yalnızca kendi penceresine gelen klavye olaylarını yakalar. Kaydedilen tuşlar zaman bilgisiyle listelenebilir ve dosyaya aktarılabilir.
 
-Projenin temel amacı; **Event Handling**, sınıf ve nesne kullanımı, sorumlulukların ayrılması ve dosya işlemleri gibi C# konularını Windows Forms üzerinde uygulamaktır.
+Projenin amacı; C# ile olay yönetimi, sınıf ve nesne kullanımı, servis-model ayrımı ve dosya işlemleri konularını uygulamalı olarak geliştirmektir.
 
-## Özellikler
+## 🖼️ Uygulama Görseli
+
+<p align="center">
+  <img src="Screenshots/key-event-log.png" alt="Key Event Logger uygulamasında kaydedilen klavye olayları" width="800">
+</p>
+
+## ✨ Özellikler
 
 | Özellik | Açıklama |
 |---|---|
 | **Start** | Klavye olaylarının kaydını başlatır. |
-| **Stop** | Devam eden kayıt işlemini durdurur. |
-| **Clear** | Görüntülenen ve bellekte tutulan kayıtları temizler. |
-| **Save** | Kayıtları kullanıcının seçtiği konuma `.txt` dosyası olarak kaydeder. |
-| **Zaman bilgisi** | Her kayıtla birlikte olayın gerçekleştiği zaman bilgisi tutulur. |
-| **Durum göstergesi** | Kayıt işleminin aktif veya durmuş olduğunu arayüzde gösterir. |
+| **Stop** | Aktif kayıt işlemini durdurur. |
+| **Clear** | Bellekte tutulan kayıtları ve listedeki görünümü temizler. |
+| **Save** | Kaydedilen olayları dosyaya aktarır. |
+| **Zaman bilgisi** | Her tuş olayıyla birlikte gerçekleşme zamanını saklar. |
+| **Durum göstergesi** | Kayıt işleminin aktif veya durmuş olduğunu gösterir. |
 
-## Kapsam ve Gizlilik
+## 🔒 Kapsam ve Gizlilik
 
-Bu uygulama **global bir keylogger değildir**. Klavye olayları yalnızca uygulamanın kendi penceresi etkin durumdayken yakalanır. Diğer uygulamalara yazılan metinleri veya sistem genelindeki klavye girişlerini izlemez.
+Bu uygulama **global bir keylogger değildir**. Klavye olayları yalnızca uygulamanın kendi penceresi etkin durumdayken ve kullanıcı kaydı başlattığında yakalanır. Diğer uygulamalardaki yazıları veya sistem genelindeki klavye girişlerini izlemez.
 
-Proje, Windows Forms klavye olaylarını öğrenmek ve test etmek amacıyla hazırlanmıştır.
-
-## Kullanılan Teknolojiler
+## 🛠️ Kullanılan Teknolojiler
 
 - **Programlama dili:** C#
 - **Platform:** .NET 10 (Windows)
@@ -48,7 +47,7 @@ Proje, Windows Forms klavye olaylarını öğrenmek ve test etmek amacıyla haz�
 - **IDE:** Visual Studio 2026
 - **Sürüm kontrolü:** Git ve GitHub
 
-## Kurulum ve Çalıştırma
+## 🚀 Kurulum ve Çalıştırma
 
 ### Gereksinimler
 
@@ -64,66 +63,60 @@ Proje, Windows Forms klavye olaylarını öğrenmek ve test etmek amacıyla haz�
    git clone https://github.com/yaseminu0/YMH219-KeyEventLogger.git
    ```
 
-2. İndirilen proje klasörünü Visual Studio ile açın.
+2. Proje klasörünü Visual Studio ile açın.
 3. `YMH219_KeyEventLogger.slnx` çözüm dosyasını açın.
 4. Gerekli bağımlılıkların yüklenmesini bekleyin.
-5. Uygulamayı **F5** tuşuyla veya Visual Studio üzerindeki **Start** seçeneğiyle çalıştırın.
+5. Uygulamayı **F5** tuşuyla çalıştırın.
 
-## Kullanım
+## 🎮 Kullanım
 
-1. Uygulamayı başlatın.
-2. Kayıt işlemini başlatmak için **Start** butonuna tıklayın.
-3. Uygulamanın pratik alanına metin girin veya klavye tuşlarına basın.
-4. Yakalanan tuş olaylarını ve zaman bilgilerini kayıt listesinden takip edin.
-5. Kayıt işlemini bitirmek için **Stop** butonuna tıklayın.
-6. Kayıtları dışa aktarmak için **Save** butonuna tıklayın ve dosya konumunu seçin.
-7. Yeni bir kayıt listesi oluşturmak için **Clear** butonunu kullanın.
+1. Uygulamayı çalıştırın.
+2. **Start** butonuna tıklayarak kaydı başlatın.
+3. Uygulama penceresi aktifken klavye tuşlarına basın.
+4. Kaydedilen tuşları ve zaman bilgilerini listeden takip edin.
+5. **Stop** ile kaydı durdurun.
+6. **Save** ile kayıtları dosyaya aktarın.
+7. **Clear** ile kayıt listesini temizleyin.
 
-## Proje Yapısı
+## 📁 Proje Yapısı
 
 ```text
 YMH219-KeyEventLogger/
+├── Screenshots/
+│   └── key-event-log.png
+├── YMH219_KeyEventLogger/
+│   ├── Models/
+│   │   └── KeyLog.cs
+│   ├── Services/
+│   │   └── KeyLoggerService.cs
+│   ├── Form1.cs
+│   └── Program.cs
 ├── .gitignore
-├── YMH219_KeyEventLogger.slnx
-└── YMH219_KeyEventLogger/
-    ├── App.config
-    ├── Form1.cs
-    ├── Form1.Designer.cs
-    ├── Form1.resx
-    ├── Form1.sq-MK.resx
-    ├── Program.cs
-    ├── Models/
-    │   └── KeyLog.cs
-    ├── Services/
-    │   └── KeyLoggerService.cs
-    └── Properties/
-        ├── AssemblyInfo.cs
-        ├── Resources.Designer.cs
-        └── Resources.resx
+├── README.md
+└── YMH219_KeyEventLogger.slnx
 ```
 
-## Temel Bileşenler
+## 🧩 Temel Bileşenler
 
-- **Form1.cs:** Formun davranışını, kullanıcı etkileşimlerini ve klavye olaylarının arayüze aktarılmasını yönetir.
-- **Form1.Designer.cs:** Windows Forms arayüz kontrollerinin tasarım kodunu içerir.
-- **Models/KeyLog.cs:** Bir klavye kaydını ve bu kayda ait zaman bilgisini temsil eden model sınıfıdır.
-- **Services/KeyLoggerService.cs:** Kayıt durumunu ve kayıt listesiyle ilgili işlemleri yönetir.
-- **Program.cs:** Uygulamanın başlangıç noktasını içerir.
+- **Form1.cs:** Form arayüzünü, kullanıcı etkileşimlerini ve klavye olaylarını yönetir.
+- **Models/KeyLog.cs:** Tuş adını ve gerçekleşme zamanını temsil eder.
+- **Services/KeyLoggerService.cs:** Kayıt durumunu, olay listesini ve dosyaya aktarma işlemlerini yönetir.
+- **Program.cs:** Uygulamanın başlangıç noktasıdır.
 
-## Uygulanan OOP Konuları
+## 📚 Uygulanan OOP Konuları
 
-Bu projede aşağıdaki programlama konuları kullanılmıştır:
+- Sınıflar ve Nesneler (Classes and Objects)
+- Olay Yönetimi (Event Handling)
+- Sorumlulukların Ayrılması (Separation of Responsibilities)
+- Model ve Servis Yapısı (Model and Service Structure)
+- Koleksiyonlar (Collections)
+- Dosya İşlemleri (File I/O)
+- Windows Forms Kontrolleri ve Diyaloglar
 
-- **Sınıflar ve Nesneler (Classes and Objects)**
-- **Olay Yönetimi (Event Handling)**
-- **Sorumlulukların Ayrılması (Separation of Responsibilities)**
-- **Model ve Servis Yapısı (Model and Service Structure)**
-- **Koleksiyonlarla Çalışma (Collections)**
-- **Dosya İşlemleri (File I/O)**
-- **Windows Forms Kontrolleri ve Diyaloglar (Controls and Dialogs)**
+## 🎓 Ders ve Geliştirici Bilgileri
 
-## Ders Bilgisi
-
-- **Ders:** YMH 219 – Nesne Tabanlı Programlama
+- **Ders:** YMH219 – Nesne Tabanlı Programlama
 - **Üniversite:** Fırat Üniversitesi
-- **Proje:** Key Event Logger
+- **Bölüm:** Yazılım Mühendisliği
+- **Öğrenci:** Yasemin Ubeyd
+- **Öğrenci Numarası:** 250541603
